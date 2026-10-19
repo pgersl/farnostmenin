@@ -16,7 +16,7 @@ intention="Za Karla a Terezii Kolegarovy a rodinu Kolegarovu a Odrážkovu"
 day="22" 
 month="říj" 
 text="Památka sv. Jana Pavla II., papeže"
-reading="https://m.liturgie.cz/misal/08sanctoral/10_22.htm" 
+reading="https://m.liturgie.cz/misal/06mezidobi/29_04.htm" 
 time="9:00 mše sv." 
 intention="Za † Tomáše Novotňáka a živou a † rodinu"
 >}}
