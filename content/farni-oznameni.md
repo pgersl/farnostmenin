@@ -3,7 +3,7 @@ title: Farní oznámení
 type: unlisted
 ---
 
-Sbírka na zvony bude až příští neděli 25. 10.
+V sakristii jsou k dispozici stolní kalendáře s katolickým kalendáriem na příští rok.
 
 Byl spuštěn projekt [Začni, kde jsi](https://zacnikdejsi.cz/).
 
