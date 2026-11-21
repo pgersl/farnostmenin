@@ -3,9 +3,9 @@ title: Farní oznámení
 type: unlisted
 ---
 
-V sakristii jsou k dispozici stolní kalendáře s katolickým kalendáriem na příští rok.
+V sakristii je možné zapisovat si mešní úmysly na rok 2027. Vzadu na stolíku je k dispozici Průvodce pro dobu adventní.
 
-Byl spuštěn projekt [Začni, kde jsi](https://zacnikdejsi.cz/).
+Setkání PRF bude ve čtvrtek 26.11. po večerní mši na faře.
 
 **Sbírka na opravu zvonů:**
 
