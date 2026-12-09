@@ -5,7 +5,9 @@ type: unlisted
 
 V sakristii je možné zapisovat si mešní úmysly na rok 2027. Vzadu na stolíku je k dispozici Průvodce pro dobu adventní.
 
-Setkání PRF bude ve čtvrtek 26.11. po večerní mši na faře.
+Průvodce dobou adventní je dostupný také v mobilní aplikaci:
+
+![](/imgs/aktuality/pruvodce-adventem.jpg)
 
 **Sbírka na opravu zvonů:**
 
